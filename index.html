@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ritesh | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS (scroll animations) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-circle"></div>
+        <p>Launching portfolio...</p>
+    </div>
+
+    <!-- THEME TOGGLE -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        🌙
+    </button>
+
+    <!-- PARTICLES BACKGROUND -->
+    <div id="particles-js"></div>
+
+    <!-- FLOATING SHAPES -->
+    <div class="floating-shape shape1"></div>
+    <div class="floating-shape shape2"></div>
+    <div class="floating-shape shape3"></div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <h2 class="logo">Ritesh<span>.</span></h2>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="hero-inner" data-aos="fade-up">
+            <div class="hero-text">
+                <p class="hero-tag">Frontend • Cybersecurity • Builder</p>
+                <h1>Hi, I'm <span class="highlight">Ritesh</span></h1>
+                <h2><span class="typed-text"></span></h2>
+
+                <p class="hero-desc">
+                    I build modern, responsive web experiences with a touch of 
+                    neon and security in mind. Exploring the space between 
+                    clean design and powerful backend systems.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn primary" onclick="scrollToSection('projects')">View Projects</button>
+                    <button class="btn ghost" onclick="scrollToSection('contact')">Contact Me</button>
+                </div>
+            </div>
+
+            <div class="hero-photo-wrapper" data-tilt data-tilt-max="15" data-tilt-speed="400">
+                <div class="hero-photo-ring ring1"></div>
+                <div class="hero-photo-ring ring2"></div>
+                <img src="profile.jpg" alt="Ritesh portrait" class="hero-photo" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+        <div class="section-header" data-aos="fade-right">
+            <h2>About Me</h2>
+            <p>Developer • Learner • Problem Solver</p>
+        </div>
+        <div class="about-content" data-aos="fade-up">
+            <div class="about-text">
+                <p>
+                    I'm Ritesh, a frontend developer and cybersecurity enthusiast who enjoys building
+                    clean, modern interfaces and secure systems. I love experimenting with new tech,
+                    frameworks, and tools that make the web more interactive and intuitive.
+                </p>
+                <p>
+                    When I'm not coding, I'm usually exploring security concepts, reading about
+                    modern architectures, or brainstorming project ideas that mix practicality with fun.
+                </p>
+            </div>
+            <div class="about-card" data-tilt data-tilt-max="10">
+                <h3>Quick Snapshot</h3>
+                <ul>
+                    <li>🚀 Focus: Frontend & Cybersecurity</li>
+                    <li>🧠 Learning: React, Node, Cloud & DevSec</li>
+                    <li>💼 Goal: Full-stack & Security engineer</li>
+                    <li>🎮 Hobbies: Gaming, tech experiments</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+        <div class="section-header" data-aos="zoom-in">
+            <h2>Skills</h2>
+            <p>Tech stack I work with</p>
+        </div>
+        <div class="skills-grid" data-aos="fade-up">
+            <div class="skill-pill">HTML5</div>
+            <div class="skill-pill">CSS3</div>
+            <div class="skill-pill">JavaScript (ES6+)</div>
+            <div class="skill-pill">Responsive Design</div>
+            <div class="skill-pill">Cybersecurity Basics</div>
+            <div class="skill-pill">Node.js</div>
+            <div class="skill-pill">MongoDB</div>
+            <div class="skill-pill">Git & GitHub</div>
+            <div class="skill-pill">REST APIs</div>
+            <div class="skill-pill">Linux / CLI</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+        <div class="section-header" data-aos="fade-right">
+            <h2>Projects</h2>
+            <p>Things I've built & experimented with</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card" data-aos="fade-up" data-tilt>
+                <div class="project-tag">Featured</div>
+                <h3>Premium Portfolio</h3>
+                <p>
+                    A neon cyberpunk themed portfolio with animations, particles, 
+                    theme toggle, and interactive elements to showcase my work.
+                </p>
+                <div class="project-meta">
+                    <span>HTML • CSS • JS</span>
+                    <span>Animations • UI/UX</span>
+                </div>
+                <button class="project-btn">Live (soon)</button>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-tilt>
+                <div class="project-tag alt">Security</div>
+                <h3>Secure Notes App</h3>
+                <p>
+                    Notes application with authentication, CRUD features, pinned notes,
+                    and a focus on safe handling of user data.
+                </p>
+                <div class="project-meta">
+                    <span>Node • Express • MongoDB</span>
+                    <span>Auth • CRUD</span>
+                </div>
+                <button class="project-btn">View Code</button>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-tilt>
+                <div class="project-tag">Community</div>
+                <h3>Dev Community Platform</h3>
+                <p>
+                    Community web app with profiles, messaging, posts, and an
+                    interactive UI aimed at connecting learners and builders.
+                </p>
+                <div class="project-meta">
+                    <span>Node • MongoDB • JS</span>
+                    <span>Real-time Features</span>
+                </div>
+                <button class="project-btn">In Progress</button>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+        <div class="section-header" data-aos="zoom-in">
+            <h2>Contact</h2>
+            <p>Let’s build something awesome</p>
+        </div>
+        <div class="contact-content" data-aos="fade-up">
+            <p>
+                Want to collaborate, discuss an idea, or just say hi?
+                Drop a message and I'll get back to you.
+            </p>
+            <div class="contact-details">
+                <p>📧 <strong>ritesh@example.com</strong></p>
+                <p>📸 Instagram: <strong>@ritesh.codes</strong></p>
+                <p>🔗 GitHub: <strong>github.com/ritesh</strong> (example)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Ritesh • Crafted with 💜 & ⚡</p>
+    </footer>
+
+    <!-- LIBRARIES -->
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- MAIN SCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
